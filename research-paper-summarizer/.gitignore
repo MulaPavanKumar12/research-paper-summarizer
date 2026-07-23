@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+
+# Uploaded PDFs saved by the backend at runtime
+backend/uploaded_papers/
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
